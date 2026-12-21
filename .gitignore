@@ -12,3 +12,23 @@ Archivos de configuración de IDE
 
 Archivos generados
 *.xlsx
+
+# Security & local exclusions (PASO 3)
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.kdbx
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+credentials.json
+secrets.toml
